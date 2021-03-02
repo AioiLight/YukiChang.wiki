@@ -2,7 +2,7 @@
 !yuki init <adminRoleId> <targetRoleId>
 ```
 
-YukiChang を初期化します。
+YukiChang を初期化します。既に初期化されている場合は再度初期化されます。
 
 ## パラメータ
 
